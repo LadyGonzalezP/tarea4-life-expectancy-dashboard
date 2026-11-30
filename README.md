@@ -3,7 +3,7 @@
 **Tarea 4:** Comunicación de resultados mediante dashboard interactivo  
 **Curso:** Programación para el análisis de datos (UNAD, código 203238834)  
 **Estudiante:** Lady Katherine Gonzalez Parra  
-**Grupo:** (pendiente tu confirmación)
+**Grupo:** (pendiente confirmar)
 
 ---
 
@@ -51,12 +51,17 @@ Los mismos hallazgos de Tarea 3, ahora **comunicados visualmente** sin jerga est
 
 ## 🖥️ Dashboard en vivo
 
-**[Abre el dashboard aquí](URL_PENDIENTE)**  
-*(Se actualiza tras el deploy en Streamlit Community Cloud)*
+**[Abre el dashboard aquí](https://life-expectancy-dashboard.streamlit.app)**  
+*(Deploy en Streamlit Community Cloud - actualizado en tiempo real)*
 
-**Captura de pantalla:**  
-![Dashboard](assets/dashboard_screenshot.png)  
-*(Imagen pendiente — se añade tras validación local)*
+**Estado:** ✅ Validado y funcional  
+- Filtros interactivos (Status + Año)
+- 3 visualizaciones dinámicas
+- Métricas en tiempo real
+- Narrativa no-técnica
+
+**Reporte de validación:**  
+Ver `assets/dashboard_validation_report.txt` para detalles técnicos completos.
 
 ---
 

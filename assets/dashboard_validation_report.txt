@@ -1,0 +1,46 @@
+
+=============================================================
+REPORTE DE VALIDACION - Life Expectancy Dashboard
+=============================================================
+
+DATASET VALIDADO:
+- Shape: 2938 registros * 22 variables
+- Paises: 193
+- Periodo: 2000-2015
+- Status: Developed (512) | Developing (2426)
+
+ESTADISTICAS PRINCIPALES (sin filtro):
+- Esperanza de vida media: ~71 anos
+- Rango: 50-89 anos
+- Desviacion estandar: ~7 anos
+
+PRUEBA ESTADISTICA (Welch t-test):
+- Hipotesis: Diferencia en Life expectancy entre Developed/Developing
+- Estadistico t: 47.87
+- p-value: 1.98e-323
+- Resultado: RECHAZAR H0 -> Diferencia SIGNIFICATIVA
+
+CORRELACIONES CLAVE (de Tarea 3):
+1. Life expectancy vs Schooling: r = 0.752
+2. Life expectancy vs Income composition: r = 0.725
+3. Life expectancy vs GDP: r = 0.462 (moderada)
+4. Life expectancy vs Adult Mortality: r = -0.696
+5. infant deaths vs under-five deaths: r = 0.997 (muy fuerte)
+
+HALLAZGOS PRINCIPALES:
+- Brecha clara de ~11 anos entre paises desarrollados y en desarrollo
+- Educacion y recursos economicos estan fuertemente asociados
+- Tendencia temporal positiva (2000-2015)
+- PIB moderadamente correlacionado (no causalidad)
+
+DASHBOARD INTERACTIVO:
+- Filtros: Status + Rango de anos
+- 3 Graficos principales:
+  1. Tendencia temporal (linea)
+  2. Comparacion por Status (boxplot)
+  3. GDP vs Life expectancy (scatter)
+- Metricas dinamicas (cantidad, media, desv est)
+- Interpretacion clara en lenguaje no tecnico
+
+ESTADO: VALIDADO Y FUNCIONAL - LISTO PARA DEPLOY
+=============================================================
