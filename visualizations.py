@@ -59,7 +59,7 @@ def plot_status_comparison(df: pd.DataFrame) -> plt.Figure:
     fig, ax = plt.subplots(figsize=(10, 6))
 
     # Boxplot by Status
-    sns.boxplot(data=df, x="Status", y="Life expectancy", ax=ax, palette="Set2")
+    sns.boxplot(data=df, x="Status", y="Life expectancy", ax=ax, hue="Status", legend=False)
     ax.set_title("Distribución de esperanza de vida según status de desarrollo",
                  fontsize=14, fontweight='bold')
     ax.set_xlabel("Status", fontsize=12)
