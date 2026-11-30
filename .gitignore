@@ -43,7 +43,7 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
+# *.ipynb  # Permitir notebooks de Tarea
 
 # Data
 *.csv
